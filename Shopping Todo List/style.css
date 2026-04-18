@@ -1,0 +1,43 @@
+
+
+body{
+    font-family: "Poppins", sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.container{
+    padding: 20px;
+    margin-top: 150px;
+    border-radius: 10px;
+    background-color:#ED5F42;
+    width: 400px;
+}
+
+form{
+    display: flex;
+    gap: 20px;
+}
+
+input{
+    flex: 1;
+    padding: 8px;
+}
+
+button{
+    padding: 8px;
+}
+
+li{
+    margin-top: 20px;
+    list-style-type: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.strike{
+    text-decoration: line-through;
+}
